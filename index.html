@@ -1,56 +1,431 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Stock Advisor Group – Stock Market Education</title>
-<meta name="description" content="Stock market education and learning community on Telegram. Educational content only.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%}
-body{font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif;background:linear-gradient(160deg,#050b2e 0%,#0a2a63 55%,#0b4f95 100%);background-attachment:fixed;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
-.card{width:100%;max-width:395px;background:#06122b;border-radius:30px;padding:30px 20px 22px;text-align:center;box-shadow:0 25px 60px rgba(0,0,0,.45)}
-.avatar{width:114px;height:114px;border-radius:50%;border:4px solid #00d9ff;object-fit:cover;display:block;margin:0 auto 18px}
-h1{font-size:clamp(20px,6.2vw,26px);font-weight:800;line-height:1.2;margin-bottom:20px}
-.btn{display:block;width:100%;padding:15px 10px;border-radius:999px;background:linear-gradient(90deg,#00e1ff,#00f5a0);color:#000;font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s}
-.btn:active{transform:scale(.97)}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-ul{list-style:none;margin:20px 0;display:grid;gap:11px}
-li{font-size:clamp(14px,4.2vw,17px);color:#d8dde8;line-height:1.35}
-#redir{margin:12px 0 8px;font-size:12px;color:#9fb3d1;min-height:20px}
-.disc{font-size:11px;color:#7d889c;line-height:1.5}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}
-</style>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1172480435433491');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1172480435433491&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™ | Stock Market Learning & Chart Analysis</title>
+    <meta name="description" content="Join 𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™ on Telegram for daily Indian stock market chart analysis, price action concepts, and educational market updates.">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slateDark: '#070B14',
+                        cardDark: '#0F172A',
+                        cardBorder: '#1E293B',
+                        brandEmerald: '#10B981',
+                        brandGold: '#F59E0B',
+                        telegramBlue: '#229ED9'
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle background grid & glow effects */
+        body {
+            background-color: #070B14;
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(34, 158, 217, 0.08) 0%, transparent 45%);
+            color: #F8FAFC;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .cta-btn-glow {
+            box-shadow: 0 0 25px rgba(34, 158, 217, 0.35);
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .cta-btn-glow:hover {
+            box-shadow: 0 0 35px rgba(34, 158, 217, 0.55);
+            transform: translateY(-2px);
+        }
+
+        .cta-btn-glow:active {
+            transform: scale(0.98);
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(30, 41, 59, 0.9);
+        }
+    </style>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2199390257629857');
+    fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
 </head>
-<body>
-<main class="card">
-  <img class="avatar" src="https://iili.io/oq0wQJn.jpg" alt="Stock Advisor Group">
-  <h1>𝑺𝑻𝑶𝑪𝑲 𝑨𝑫𝑽𝑰𝑺𝑶𝑹 𝑮𝑹𝑶𝑼𝑷 ™</h1>
-  <a class="btn" href="https://t.me/+OqScNwZKKJFhMzk1" target="_blank" rel="noopener">Join Telegram</a>
-  <ul>
-    <li>📊 Stock Market Education</li>
-    <li>📚 Learn Nifty, BankNifty &amp; Sensex Basics</li>
-    <li>🎓 Beginner-Friendly Learning</li>
-  </ul>
-  <a class="btn" href="https://t.me/+OqScNwZKKJFhMzk1" target="_blank" rel="noopener">Join Telegram</a>
-    <p class="disc">Disclaimer: This page is for educational purposes only and is not investment advice. We are not SEBI registered. Market investments are subject to risk; no profit or return is guaranteed.</p>
-</main>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-brandEmerald selection:text-slate-900">
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2199390257629857&ev=PageView&noscript=1"
+    /></noscript>
+
+    <!-- Top Educational Compliance Banner -->
+    <div class="w-full bg-slate-900/90 border-b border-slate-800/80 py-2 px-4 text-center">
+        <p class="text-[11px] sm:text-xs text-slate-300 font-medium tracking-wide">
+            <span class="inline-block w-2 h-2 rounded-full bg-brandEmerald mr-1.5 animate-pulse"></span>
+            100% Educational Stock Market Learning Community • No Paid Tips
+        </p>
+    </div>
+
+    <!-- Main Centered Container (Mobile-First Single Column) -->
+    <main class="w-full max-w-lg mx-auto px-4 pt-7 pb-12 flex-grow">
+
+        <!-- HERO SECTION -->
+        <header class="text-center flex flex-col items-center">
+            <!-- Brand Logo with Subtle Glow -->
+            <div class="relative mb-5">
+                <div class="absolute -inset-1.5 bg-gradient-to-tr from-brandEmerald via-telegramBlue to-brandGold rounded-full blur opacity-45"></div>
+                <div class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1 bg-slate-900 border border-slate-700/80 overflow-hidden shadow-2xl">
+                    <img 
+                        src="https://iili.io/ooXMoVS.jpg" 
+                        alt="𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™ Logo" 
+                        onerror="this.onerror=null; this.src='https://placehold.co/200x200/0F172A/10B981?text=TWS';"
+                        class="w-full h-full object-cover rounded-full"
+                    >
+                </div>
+            </div>
+
+            <!-- Educational Badge -->
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/70 border border-emerald-500/30 text-brandEmerald text-xs font-semibold mb-3">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                <span>Stock Market Learning & Chart Analysis</span>
+            </div>
+
+            <!-- Channel Name -->
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mb-2">
+                𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™
+            </h1>
+
+            <!-- Value Proposition Headline (Hinglish + English for Indian Audience Clarity) -->
+            <h2 class="text-lg sm:text-xl font-bold text-slate-100 leading-snug mb-3">
+                Learn Price Action & Market Structure Daily
+            </h2>
+
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-md mb-6">
+                Indian Stock Market (Nifty & BankNifty) ke charts, support-resistance zones aur disciplined risk management ko simple bhasha mein samjhein.
+            </p>
+
+            <!-- PRIMARY CTA BUTTON -->
+            <a 
+                href="https://t.me/+N3-mRR5S6MYzOGFl" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="cta-btn-glow w-full sm:w-auto min-w-[290px] inline-flex items-center justify-center gap-3 bg-gradient-to-r from-[#229ED9] to-[#1D8AC0] hover:from-[#27A9E7] hover:to-[#229ED9] text-white font-bold text-base sm:text-lg py-4 px-7 rounded-2xl shadow-lg cursor-pointer"
+            >
+                <!-- Telegram SVG Icon -->
+                <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Join Free Telegram Channel</span>
+            </a>
+
+            <span class="mt-2.5 text-xs text-slate-400">
+                Instant access • Free educational chart studies
+            </span>
+        </header>
+
+        <!-- QUICK STATS / TRUST STRIP (3-Column Mini Cards) -->
+        <section aria-label="Channel Highlights" class="grid grid-cols-3 gap-2.5 sm:gap-3 my-8">
+            <div class="glass-card rounded-2xl p-3 text-center">
+                <div class="text-brandEmerald font-bold text-sm sm:text-base mb-0.5">Daily</div>
+                <div class="text-[11px] sm:text-xs text-slate-300 leading-tight">Chart Insights</div>
+            </div>
+            <div class="glass-card rounded-2xl p-3 text-center">
+                <div class="text-brandGold font-bold text-sm sm:text-base mb-0.5">Logic First</div>
+                <div class="text-[11px] sm:text-xs text-slate-300 leading-tight">Risk Management Focus</div>
+            </div>
+            <div class="glass-card rounded-2xl p-3 text-center">
+                <div class="text-telegramBlue font-bold text-sm sm:text-base mb-0.5">100% Free</div>
+                <div class="text-[11px] sm:text-xs text-slate-300 leading-tight">Educational Updates</div>
+            </div>
+        </section>
+
+        <!-- WHAT YOU WILL LEARN SECTION -->
+        <section aria-labelledby="learn-heading" class="mb-8">
+            <div class="flex items-center justify-between mb-4">
+                <h3 id="learn-heading" class="text-base sm:text-lg font-bold text-white">
+                    What You Will Learn Inside
+                </h3>
+                <span class="text-xs font-medium text-brandEmerald bg-emerald-950/60 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">
+                    Study Modules
+                </span>
+            </div>
+
+            <div class="space-y-3">
+                <!-- Card 1 -->
+                <div class="glass-card rounded-2xl p-4 flex items-start gap-3.5 transition-colors hover:border-slate-700">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-brandEmerald shrink-0 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="text-sm sm:text-base font-semibold text-white mb-1">
+                            Index & Stock Chart Analysis
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Nifty, BankNifty aur major stocks ke key levels aur chart patterns ka detailed educational breakdown.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card rounded-2xl p-4 flex items-start gap-3.5 transition-colors hover:border-slate-700">
+                    <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-telegramBlue shrink-0 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="text-sm sm:text-base font-semibold text-white mb-1">
+                            Price Action & Support/Resistance
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Bina kisi complicated indicator ke pure price action, trendlines aur demand-supply zones ko identify karna seekhein.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card rounded-2xl p-4 flex items-start gap-3.5 transition-colors hover:border-slate-700">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-brandGold shrink-0 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="text-sm sm:text-base font-semibold text-white mb-1">
+                            Risk Management & Trading Psychology
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Capital protection, position sizing aur emotional discipline ke practical rules jo har learner ke liye zaroori hain.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card rounded-2xl p-4 flex items-start gap-3.5 transition-colors hover:border-slate-700">
+                    <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 shrink-0 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="text-sm sm:text-base font-semibold text-white mb-1">
+                            Pre-Market & Post-Market Updates
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Global market cues, institutional activity summary aur din bhar ke market behavior ka post-market review.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FALLBACK COPY LINK UTILITY (Bottom CTA Button Removed) -->
+        <section aria-label="Invite Link Utility" class="text-center pt-2">
+            <div class="flex items-center justify-center gap-2 text-xs text-slate-400">
+                <span>Having trouble opening Telegram?</span>
+                <button 
+                    type="button" 
+                    id="copyLinkBtn"
+                    class="text-telegramBlue hover:text-sky-300 underline font-medium focus:outline-none"
+                >
+                    Copy Invite Link
+                </button>
+            </div>
+            <div id="copyFeedback" class="hidden mt-1.5 text-xs text-brandEmerald font-medium">
+                Link copied to clipboard! Paste it in Telegram.
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER & META ADS COMPLIANCE DISCLAIMER -->
+    <footer class="w-full border-t border-slate-800/80 bg-slate-950/90 py-7 px-4">
+        <div class="max-w-lg mx-auto text-center space-y-4">
+            
+            <!-- SEBI & Educational Risk Disclaimer Box -->
+            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-4 text-left">
+                <p class="text-[11px] sm:text-xs font-bold text-amber-400 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                    </svg>
+                    Important Educational & SEBI Disclaimer
+                </p>
+                <p class="text-[11px] leading-relaxed text-slate-400">
+                    <strong class="text-slate-300">𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™</strong> is strictly an educational platform for stock market learning and technical chart analysis. We are <strong class="text-slate-300">NOT SEBI-registered</strong> investment advisors or research analysts. No content shared on this website or in our Telegram channel should be considered as financial advice, buy/sell recommendations, or guaranteed return promises. Investments and trading in the securities market are subject to market risks. Please consult a certified financial advisor before making any financial decisions.
+                </p>
+            </div>
+
+            <!-- Policy Modal Triggers (Crucial for Meta Ad Review) -->
+            <div class="flex flex-wrap items-center justify-center gap-4 text-xs text-slate-400">
+                <button type="button" onclick="openModal('privacyModal')" class="hover:text-white underline transition-colors">
+                    Privacy Policy
+                </button>
+                <span>•</span>
+                <button type="button" onclick="openModal('termsModal')" class="hover:text-white underline transition-colors">
+                    Terms & Disclaimer
+                </button>
+            </div>
+
+            <!-- Copyright & Meta Non-Affiliation Note -->
+            <div class="text-[11px] text-slate-500 space-y-1">
+                <p>&copy; <span id="currentYear"></span> 𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™. All Rights Reserved.</p>
+                <p>This site is not a part of the Facebook™ website or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Facebook™ or Meta in any way.</p>
+                <p class="pt-2 text-slate-400">
+                    Promoted By 
+                    <a 
+                        href="https://t.me/+3XoqJNLxYHswNTc1" 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="text-telegramBlue hover:text-sky-300 font-semibold underline decoration-telegramBlue/50 hover:decoration-sky-300 transition-colors"
+                    >
+                        AD BUILD AGENCY
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PRIVACY POLICY MODAL -->
+    <div id="privacyModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full max-h-[80vh] flex flex-col shadow-2xl">
+            <div class="flex items-center justify-between p-4 border-b border-slate-800">
+                <h3 id="privacyModalTitle" class="text-base font-bold text-white">Privacy Policy</h3>
+                <button type="button" onclick="closeModal('privacyModal')" class="text-slate-400 hover:text-white p-1 rounded-lg">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-4 overflow-y-auto text-xs text-slate-300 space-y-3 leading-relaxed">
+                <p><strong>1. Information Collection:</strong> 𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™ respects your privacy. This landing page does not collect personally identifiable information (such as phone numbers, bank details, or email addresses) directly on this page.</p>
+                <p><strong>2. Third-Party Links:</strong> Clicking the "Join Free Telegram Channel" button redirects you to the official Telegram messaging application, which is governed by Telegram's own Privacy Policy.</p>
+                <p><strong>3. Analytics & Advertising:</strong> Standard anonymized analytics or advertising pixels may be used to measure page performance and improve educational outreach in compliance with Meta Advertising Standards.</p>
+                <p><strong>4. Data Security:</strong> We never sell, rent, or trade user data to third parties. We never ask for trading account passwords or funds via Telegram.</p>
+            </div>
+            <div class="p-3 border-t border-slate-800 text-right">
+                <button type="button" onclick="closeModal('privacyModal')" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold px-4 py-2 rounded-xl">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TERMS & FULL DISCLAIMER MODAL -->
+    <div id="termsModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="termsModalTitle">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full max-h-[80vh] flex flex-col shadow-2xl">
+            <div class="flex items-center justify-between p-4 border-b border-slate-800">
+                <h3 id="termsModalTitle" class="text-base font-bold text-white">Terms of Use & Risk Disclosure</h3>
+                <button type="button" onclick="closeModal('termsModal')" class="text-slate-400 hover:text-white p-1 rounded-lg">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-4 overflow-y-auto text-xs text-slate-300 space-y-3 leading-relaxed">
+                <p><strong>Educational Purpose Only:</strong> All charts, levels, and market commentary provided by 𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™ are intended solely for educational and informational study.</p>
+                <p><strong>No SEBI Registration:</strong> The administrators and educators of 𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™ are not registered with the Securities and Exchange Board of India (SEBI) as investment advisors or portfolio managers.</p>
+                <p><strong>No Profit Guarantees:</strong> Trading in equities, derivatives (F&O), and indices involves substantial financial risk. Past chart observations do not guarantee future market performance.</p>
+                <p><strong>Fraud Prevention:</strong> Beware of impersonators. 𝗧𝗥𝗔𝗗𝗘 𝗪𝗜𝗧𝗛 𝗦𝗨𝗡𝗜𝗟 ™ does not offer account handling services or ask for money transfers.</p>
+            </div>
+            <div class="p-3 border-t border-slate-800 text-right">
+                <button type="button" onclick="closeModal('termsModal')" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold px-4 py-2 rounded-xl">
+                    I Understand
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vanilla JS for Modals, Copy Link & Year -->
+    <script>
+        // Set dynamic current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Modal controls for Privacy Policy & Terms
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Close modal when clicking outside dialog box
+        window.addEventListener('click', function (e) {
+            if (e.target.id === 'privacyModal') closeModal('privacyModal');
+            if (e.target.id === 'termsModal') closeModal('termsModal');
+        });
+
+        // Copy Telegram Invite Link fallback using document.execCommand for broad compatibility
+        const copyBtn = document.getElementById('copyLinkBtn');
+        const copyFeedback = document.getElementById('copyFeedback');
+        const telegramUrl = 'https://t.me/+N3-mRR5S6MYzOGFl';
+
+        if (copyBtn) {
+            copyBtn.addEventListener('click', function () {
+                try {
+                    const tempInput = document.createElement('input');
+                    tempInput.value = telegramUrl;
+                    document.body.appendChild(tempInput);
+                    tempInput.select();
+                    tempInput.setSelectionRange(0, 99999);
+                    document.execCommand('copy');
+                    document.body.removeChild(tempInput);
+
+                    copyFeedback.classList.remove('hidden');
+                    setTimeout(() => {
+                        copyFeedback.classList.add('hidden');
+                    }, 3500);
+                } catch (err) {
+                    console.error('Copy failed:', err);
+                }
+            });
+        }
+    </script>
 </body>
 </html>
